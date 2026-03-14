@@ -1,0 +1,8 @@
+{
+  "summary": "Runtime error in sample_service when handling order_created event",
+  "description": "Traceback (most recent call last):\n  File \"examples/sample_service/service.py\", line 14, in handle_event\n    return f\"{event_type}:{event_id}\"\nNameError: name 'event_id' is not defined",
+  "environment": "production",
+  "service_name": "sample-service",
+  "stack_trace": "Traceback (most recent call last):\n  File \"examples/sample_service/service.py\", line 14, in handle_event\n    return f\"{event_type}:{event_id}\"\nNameError: name 'event_id' is not defined"
+}
+
